@@ -29,32 +29,31 @@ quant = int(input('How many cakes do you wish to purchase?\n'))
 
 if menu[order-1] in shoppingcart:
             idx = shoppingcart.index(menu[order-1])
-            
             shoppingquant[idx]+=quant
-elif order == 6:
-shoppingcomplete = 1
-else:
             shoppingcart.append(menu[order-1])        
             shoppingquant.append(quant)        
-print('Added to shopping cart:', quant, 'units of', menu[order-1])
+            print('Added to shopping cart:', quant, 'units of', menu[order-1])
 elif order == 6:
-shoppingcomplete = 1
+    shoppingcomplete = 1
 else: 
-print("Sorry that was not a valid input.")
+    print("Sorry that was not a valid input.")
 
 print()
 print() 
 print(" ur shopping cat :")
 
+print(shopping_cart[kk], shopping_quant[kk], unit_price, tot_price, sep='\t\t\t')
 
 grandtot = 0.0
 print('ITEM', 'QUANT', 'CAKE PRICE', 'TOTAL', sep='\t\t\t')    
 for jj in range(len(shoppingcart)):
     idx = menu.index(shoppingcart[jj])
     unitprice=price[idx]
-    totprice = round(unit price*shoppingquant[jj], 2)
-    grand tot += tot price
-    print(shopping cart[jj], shoppingquant[jj], unitprice, totprice, sep='\t\t\t')
+    totprice = round(unitprice*shoppingquant[jj], 2)
+    grandtot += totprice
+    print(shoppingcart[kk], shoppingquant[kk], unitprice, totprice, sep='\t\t\t')
+
+    
 
 grandtot = round(grandtot, 2)
 
@@ -76,11 +75,11 @@ print ("if u want to buy a cakes(swiss francs)",range_500,"you will get discount
 
 discountdesired = input("Would you like this ultra discount? (YES/NO)")
 
-if answer = YES
+if answer == YES :
   print("What request would you like?")
-    for jj in range(len(menu)):
-        add quant.append((int(range_500//price[jj]+1)))
-        print(str(jj+1), '. Add', menu[jj], str(add quant[jj]), 'cakes')
+for jj in range(len(menu)):
+    add quant.append((int(range_500//price[jj]+1)))
+    print(str(jj+1), '. Add', menu[jj], str(add quant[jj]), 'cakes')
     addon = intinput('Please indicate your preference')
 
 if menu[addon-1] in shoppingcart:
